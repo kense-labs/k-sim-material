@@ -1,6 +1,6 @@
 # k-sim-material
 
-K1518 · 摩擦材料表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1518 · 摩擦材料表 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 物理摩擦与恢复系数材料合并器，支持 Average/Min/Max/Multiply 四种规则并校验恢复系数 [0,1000] 能量边界。
 
@@ -11,7 +11,7 @@ K1518 · 摩擦材料表 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import sim_material;`：
 
 ```sh
-k add kense-labs/k-sim-material --version "^0.1.0"
+k add kense-labs/k-sim-material --version "^0.1.1"
 k lock
 k audit
 ```
