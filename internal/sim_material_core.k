@@ -1,4 +1,4 @@
-namespace core;
+namespace sim_material_core;
 
 import std;
 

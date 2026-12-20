@@ -1,7 +1,7 @@
 namespace sim_material;
 
 import std;
-import .internal.core;
+import .internal.sim_material_core;
 
 struct MaterialPair {
     fric_a: i64 = 500,
@@ -39,7 +39,7 @@ fn combine_materials(req: MaterialPair&) -> CombinedMaterial {
     return CombinedMaterial {
         ok:          true,
         rc:          0,
-        friction:    core::combine_val(req.fric_a, req.fric_b, req.mode),
-        restitution: core::combine_val(req.rest_a, req.rest_b, req.mode),
+        friction:    sim_material_core::combine_val(req.fric_a, req.fric_b, req.mode),
+        restitution: sim_material_core::combine_val(req.rest_a, req.rest_b, req.mode),
     };
 }
