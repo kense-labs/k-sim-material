@@ -1,0 +1,8 @@
+{
+  "scope": "纯 K 物理摩擦与恢复系数材料合并器，支持 Average/Min/Max/Multiply 四种规则并校验恢复系数 [0,1000] 能量边界。",
+  "domain": "合并模式(0..4)、摩擦系数与恢复系数(0..1200)共 24 组物理材料验证。",
+  "mutant": [
+    "    if req.rest_a < 0 || req.rest_a > 1000 || req.rest_b < 0 || req.rest_b > 1000 {",
+    "    if req.rest_a < 0 || req.rest_a > 1500 || req.rest_b < 0 || req.rest_b > 1000 {"
+  ]
+}
