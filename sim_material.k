@@ -18,7 +18,7 @@ struct CombinedMaterial {
     restitution: i64  = 0,
 }
 
-fn material_diagnostic(rc: i64) -> const u8[:] {
+inline fn material_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative_friction"; }
     if rc == 2 { return "restitution_out_of_range"; }
@@ -26,7 +26,7 @@ fn material_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn combine_materials(req: MaterialPair&) -> CombinedMaterial {
+inline fn combine_materials(req: MaterialPair&) -> CombinedMaterial {
     if req.fric_a < 0 || req.fric_b < 0 {
         return CombinedMaterial { ok: false, rc: 1, .. };
     }
